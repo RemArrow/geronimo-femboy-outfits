@@ -1,0 +1,5 @@
+# game data, builds and releases stay local
+/build/
+/dist_outfits/
+/game
+__pycache__/
